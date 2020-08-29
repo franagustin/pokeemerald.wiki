@@ -78,7 +78,7 @@ As an alternative to manual installation, you can take advantage of Git and easi
 
 ### Known Merge Conflicts
 #### Surviving Poison with 1 HP
-If you have implemented [this method](https://www.pokecommunity.com/showpost.php?p=10068565&postcount=32) to survive poison outside of battle with 1 HP, you will certainly have the following two merge conflicts. To solve them, just **accept incoming changes** and afterwards take a look to the [customisation](https://github.com/franagustin/pokeemerald/wiki/Random-Poison-Damage#customisation) instructions for surviving poison.
+If you have implemented [this method](https://www.pokecommunity.com/showpost.php?p=10068565&postcount=32) to survive poison outside of battle with 1 HP, you will certainly have the following two merge conflicts. To solve them, just **accept incoming changes** and afterwards take a look to the [customisation's](https://github.com/franagustin/pokeemerald/wiki/Random-Poison-Damage#customisation) instructions for [surviving poison](https://github.com/franagustin/pokeemerald/wiki/Random-Poison-Damage#surviving-poison-outside-of-battle).
 
 <p align="center">
   <img src="https://i.imgur.com/AYuBm6q.png">
