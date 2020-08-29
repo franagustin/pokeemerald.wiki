@@ -63,7 +63,7 @@ u32 CalcPsnDamage(struct Pokemon *pokemon)
 hp -= min(CalcPsnDamage(pokemon), hp - PSN_REMAINING_HP);
 if (hp == PSN_REMAINING_HP)
 ```
-* That's all folks! You may use it with default values or proceed to customisation.
+* That's all folks! You may use it with default values or proceed to [customisation](https://github.com/franagustin/pokeemerald/wiki/Random-Poison-Damage#customisation).
 
 ## Using Git
 As an alternative to manual installation, you can take advantage of Git and easily include this changes to your project. Compatibility with vanilla pokeemerald is guaranteed, however if you have already started working on your project, there could be merge conflicts. Don't be afraid of them and try it anyway!
@@ -78,7 +78,7 @@ As an alternative to manual installation, you can take advantage of Git and easi
 
 ### Known Merge Conflicts
 #### Surviving Poison with 1 HP
-If you have implemented [this method](https://www.pokecommunity.com/showpost.php?p=10068565&postcount=32) to survive poison outside of battle with 1 HP, you will certainly have the following two merge conflicts. To solve them, just **accept incoming changes** and afterwards take a look to the customisation instructions for surviving poison.
+If you have implemented [this method](https://www.pokecommunity.com/showpost.php?p=10068565&postcount=32) to survive poison outside of battle with 1 HP, you will certainly have the following two merge conflicts. To solve them, just **accept incoming changes** and afterwards take a look to the [customisation](https://github.com/franagustin/pokeemerald/wiki/Random-Poison-Damage#customisation) instructions for surviving poison.
 
 <p align="center">
   <img src="https://i.imgur.com/AYuBm6q.png">
