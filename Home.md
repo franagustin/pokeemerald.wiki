@@ -1,1 +1,1 @@
-Welcome to the pokeemerald wiki!
+Welcome to my pokeemerald's fork wiki!
